@@ -1,0 +1,34 @@
+# 本仓库不含游戏本体（原版 SWF）与任何内嵌 HTML / 截图
+*.swf
+*.b64.txt
+*.png
+*.jpg
+*.jpeg
+*.webp
+*.gif
+
+# Ruffle 运行时二进制：由 scripts/tools/get_ruffle.py 下载到 vendor/ruffle/，不入库
+vendor/
+
+# 构建产物
+dist/
+*.tgz
+
+# 测量工具的临时浏览器目录
+_ud_*/
+scripts/tools/_ud_*/
+*.user-data/
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+.env
+
+# IDE / 系统
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db

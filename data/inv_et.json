@@ -1,0 +1,952 @@
+[
+ {
+  "idx": 123,
+  "cid": 90,
+  "flags": "0x2885",
+  "fid": 89,
+  "h": 480,
+  "col": "000000ff",
+  "ml": null,
+  "lay": {
+   "al": 2,
+   "l": 0,
+   "r": 0,
+   "ind": 0,
+   "lead": 40
+  },
+  "rect": [
+   -40,
+   3198,
+   -40,
+   577
+  ],
+  "var": "_root.player_name",
+  "text": "1",
+  "len": 49
+ },
+ {
+  "idx": 135,
+  "cid": 101,
+  "flags": "0x208d",
+  "fid": 8,
+  "h": 480,
+  "col": "ffffffff",
+  "ml": null,
+  "lay": {
+   "al": 2,
+   "l": 0,
+   "r": 0,
+   "ind": 0,
+   "lead": 40
+  },
+  "rect": [
+   -40,
+   908,
+   -40,
+   584
+  ],
+  "var": "_root.g_soundText",
+  "text": "off",
+  "len": 50
+ },
+ {
+  "idx": 137,
+  "cid": 103,
+  "flags": "0x208d",
+  "fid": 8,
+  "h": 480,
+  "col": "ffffffff",
+  "ml": null,
+  "lay": {
+   "al": 2,
+   "l": 0,
+   "r": 0,
+   "ind": 0,
+   "lead": 40
+  },
+  "rect": [
+   -40,
+   908,
+   -40,
+   584
+  ],
+  "var": "_root.g_musicText",
+  "text": "off",
+  "len": 50
+ },
+ {
+  "idx": 145,
+  "cid": 111,
+  "flags": "0x208d",
+  "fid": 8,
+  "h": 320,
+  "col": "0000ffff",
+  "ml": null,
+  "lay": {
+   "al": 2,
+   "l": 0,
+   "r": 0,
+   "ind": 0,
+   "lead": 40
+  },
+  "rect": [
+   -40,
+   2460,
+   -40,
+   402
+  ],
+  "var": "_root.gameType",
+  "text": "progressive",
+  "len": 56
+ },
+ {
+  "idx": 148,
+  "cid": 114,
+  "flags": "0x30ed",
+  "fid": 89,
+  "h": 480,
+  "col": "ffffffff",
+  "ml": null,
+  "lay": {
+   "al": 0,
+   "l": 0,
+   "r": 0,
+   "ind": 0,
+   "lead": 40
+  },
+  "rect": [
+   -40,
+   20112,
+   -40,
+   3220
+  ],
+  "var": "_root.opt_text",
+  "text": "testing\r",
+  "len": 54
+ },
+ {
+  "idx": 228,
+  "cid": 168,
+  "flags": "0x208d",
+  "fid": 89,
+  "h": 480,
+  "col": "000000ff",
+  "ml": null,
+  "lay": {
+   "al": 1,
+   "l": 0,
+   "r": 0,
+   "ind": 0,
+   "lead": 40
+  },
+  "rect": [
+   -40,
+   3376,
+   -40,
+   751
+  ],
+  "var": "_root.place_name_1",
+  "text": "1",
+  "len": 50
+ },
+ {
+  "idx": 229,
+  "cid": 169,
+  "flags": "0x208d",
+  "fid": 89,
+  "h": 480,
+  "col": "000000ff",
+  "ml": null,
+  "lay": {
+   "al": 0,
+   "l": 0,
+   "r": 0,
+   "ind": 0,
+   "lead": 40
+  },
+  "rect": [
+   -40,
+   3376,
+   -40,
+   751
+  ],
+  "var": "_root.place_score_1",
+  "text": "1",
+  "len": 51
+ },
+ {
+  "idx": 230,
+  "cid": 170,
+  "flags": "0x208d",
+  "fid": 89,
+  "h": 480,
+  "col": "000000ff",
+  "ml": null,
+  "lay": {
+   "al": 1,
+   "l": 0,
+   "r": 0,
+   "ind": 0,
+   "lead": 40
+  },
+  "rect": [
+   -40,
+   3376,
+   -40,
+   751
+  ],
+  "var": "_root.place_name_2",
+  "text": "1",
+  "len": 50
+ },
+ {
+  "idx": 231,
+  "cid": 171,
+  "flags": "0x208d",
+  "fid": 89,
+  "h": 480,
+  "col": "000000ff",
+  "ml": null,
+  "lay": {
+   "al": 0,
+   "l": 0,
+   "r": 0,
+   "ind": 0,
+   "lead": 40
+  },
+  "rect": [
+   -40,
+   3376,
+   -40,
+   751
+  ],
+  "var": "_root.place_score_2",
+  "text": "1",
+  "len": 51
+ },
+ {
+  "idx": 232,
+  "cid": 172,
+  "flags": "0x208d",
+  "fid": 89,
+  "h": 480,
+  "col": "000000ff",
+  "ml": null,
+  "lay": {
+   "al": 1,
+   "l": 0,
+   "r": 0,
+   "ind": 0,
+   "lead": 40
+  },
+  "rect": [
+   -40,
+   3376,
+   -40,
+   751
+  ],
+  "var": "_root.place_name_3",
+  "text": "1",
+  "len": 50
+ },
+ {
+  "idx": 233,
+  "cid": 173,
+  "flags": "0x208d",
+  "fid": 89,
+  "h": 480,
+  "col": "000000ff",
+  "ml": null,
+  "lay": {
+   "al": 0,
+   "l": 0,
+   "r": 0,
+   "ind": 0,
+   "lead": 40
+  },
+  "rect": [
+   -40,
+   3376,
+   -40,
+   751
+  ],
+  "var": "_root.place_score_3",
+  "text": "1",
+  "len": 51
+ },
+ {
+  "idx": 627,
+  "cid": 470,
+  "flags": "0x208d",
+  "fid": 89,
+  "h": 480,
+  "col": "000000ff",
+  "ml": null,
+  "lay": {
+   "al": 0,
+   "l": 0,
+   "r": 0,
+   "ind": 0,
+   "lead": 40
+  },
+  "rect": [
+   -40,
+   3376,
+   -40,
+   751
+  ],
+  "var": "_root.score",
+  "text": "1",
+  "len": 43
+ },
+ {
+  "idx": 628,
+  "cid": 471,
+  "flags": "0x208d",
+  "fid": 89,
+  "h": 480,
+  "col": "000000ff",
+  "ml": null,
+  "lay": {
+   "al": 0,
+   "l": 0,
+   "r": 0,
+   "ind": 0,
+   "lead": 40
+  },
+  "rect": [
+   -40,
+   3376,
+   -40,
+   751
+  ],
+  "var": "_root.level",
+  "text": "1",
+  "len": 43
+ },
+ {
+  "idx": 635,
+  "cid": 478,
+  "flags": "0x20ed",
+  "fid": 89,
+  "h": 480,
+  "col": "000000ff",
+  "ml": null,
+  "lay": {
+   "al": 2,
+   "l": 0,
+   "r": 0,
+   "ind": 0,
+   "lead": 40
+  },
+  "rect": [
+   -40,
+   9568,
+   -40,
+   1199
+  ],
+  "var": "_root.end_text",
+  "text": "Testing\rasdf",
+  "len": 58
+ },
+ {
+  "idx": 636,
+  "cid": 479,
+  "flags": "0x208d",
+  "fid": 89,
+  "h": 480,
+  "col": "000000ff",
+  "ml": null,
+  "lay": {
+   "al": 1,
+   "l": 0,
+   "r": 0,
+   "ind": 0,
+   "lead": 40
+  },
+  "rect": [
+   -40,
+   3376,
+   -40,
+   751
+  ],
+  "var": "_root.place_name_1",
+  "text": "1",
+  "len": 50
+ },
+ {
+  "idx": 637,
+  "cid": 480,
+  "flags": "0x208d",
+  "fid": 89,
+  "h": 480,
+  "col": "000000ff",
+  "ml": null,
+  "lay": {
+   "al": 0,
+   "l": 0,
+   "r": 0,
+   "ind": 0,
+   "lead": 40
+  },
+  "rect": [
+   -40,
+   3376,
+   -40,
+   751
+  ],
+  "var": "_root.place_score_1",
+  "text": "1",
+  "len": 51
+ },
+ {
+  "idx": 638,
+  "cid": 481,
+  "flags": "0x208d",
+  "fid": 89,
+  "h": 480,
+  "col": "000000ff",
+  "ml": null,
+  "lay": {
+   "al": 1,
+   "l": 0,
+   "r": 0,
+   "ind": 0,
+   "lead": 40
+  },
+  "rect": [
+   -40,
+   3376,
+   -40,
+   751
+  ],
+  "var": "_root.place_name_2",
+  "text": "1",
+  "len": 50
+ },
+ {
+  "idx": 639,
+  "cid": 482,
+  "flags": "0x208d",
+  "fid": 89,
+  "h": 480,
+  "col": "000000ff",
+  "ml": null,
+  "lay": {
+   "al": 0,
+   "l": 0,
+   "r": 0,
+   "ind": 0,
+   "lead": 40
+  },
+  "rect": [
+   -40,
+   3376,
+   -40,
+   751
+  ],
+  "var": "_root.place_score_2",
+  "text": "1",
+  "len": 51
+ },
+ {
+  "idx": 640,
+  "cid": 483,
+  "flags": "0x208d",
+  "fid": 89,
+  "h": 480,
+  "col": "000000ff",
+  "ml": null,
+  "lay": {
+   "al": 1,
+   "l": 0,
+   "r": 0,
+   "ind": 0,
+   "lead": 40
+  },
+  "rect": [
+   -40,
+   3376,
+   -40,
+   751
+  ],
+  "var": "_root.place_name_3",
+  "text": "1",
+  "len": 50
+ },
+ {
+  "idx": 641,
+  "cid": 484,
+  "flags": "0x208d",
+  "fid": 89,
+  "h": 480,
+  "col": "000000ff",
+  "ml": null,
+  "lay": {
+   "al": 0,
+   "l": 0,
+   "r": 0,
+   "ind": 0,
+   "lead": 40
+  },
+  "rect": [
+   -40,
+   3376,
+   -40,
+   751
+  ],
+  "var": "_root.place_score_3",
+  "text": "1",
+  "len": 51
+ },
+ {
+  "idx": 671,
+  "cid": 502,
+  "flags": "0x306d",
+  "fid": 89,
+  "h": 520,
+  "col": "000000ff",
+  "ml": null,
+  "lay": {
+   "al": 0,
+   "l": 0,
+   "r": 0,
+   "ind": 0,
+   "lead": 40
+  },
+  "rect": [
+   -40,
+   14399,
+   -40,
+   9851
+  ],
+  "var": "_root.help_text",
+  "text": null,
+  "len": 46
+ },
+ {
+  "idx": 719,
+  "cid": 536,
+  "flags": "0x308d",
+  "fid": 8,
+  "h": 600,
+  "col": "ff0000ff",
+  "ml": null,
+  "lay": {
+   "al": 0,
+   "l": 0,
+   "r": 0,
+   "ind": 0,
+   "lead": 40
+  },
+  "rect": [
+   -40,
+   1260,
+   -40,
+   720
+  ],
+  "var": "_root.level",
+  "text": "100",
+  "len": 44
+ },
+ {
+  "idx": 882,
+  "cid": 575,
+  "flags": "0x300d",
+  "fid": 8,
+  "h": 480,
+  "col": "000000ff",
+  "ml": null,
+  "lay": {
+   "al": 0,
+   "l": 0,
+   "r": 0,
+   "ind": 0,
+   "lead": 40
+  },
+  "rect": [
+   -40,
+   2699,
+   -40,
+   780
+  ],
+  "var": "_root.fps",
+  "text": null,
+  "len": 39
+ },
+ {
+  "idx": 899,
+  "cid": 587,
+  "flags": "0x200d",
+  "fid": 8,
+  "h": 480,
+  "col": "ff0000ff",
+  "ml": null,
+  "lay": {
+   "al": 0,
+   "l": 0,
+   "r": 0,
+   "ind": 0,
+   "lead": 40
+  },
+  "rect": [
+   -40,
+   2040,
+   -40,
+   584
+  ],
+  "var": "_root.hero.jump_count",
+  "text": null,
+  "len": 50
+ },
+ {
+  "idx": 906,
+  "cid": 591,
+  "flags": "0x308d",
+  "fid": 8,
+  "h": 320,
+  "col": "ffffffff",
+  "ml": null,
+  "lay": {
+   "al": 1,
+   "l": 0,
+   "r": 0,
+   "ind": 0,
+   "lead": 40
+  },
+  "rect": [
+   -40,
+   639,
+   -40,
+   402
+  ],
+  "var": "_root.hero.hp",
+  "text": "100",
+  "len": 46
+ },
+ {
+  "idx": 912,
+  "cid": 595,
+  "flags": "0x308d",
+  "fid": 8,
+  "h": 320,
+  "col": "ffffffff",
+  "ml": null,
+  "lay": {
+   "al": 0,
+   "l": 0,
+   "r": 0,
+   "ind": 0,
+   "lead": 40
+  },
+  "rect": [
+   -40,
+   812,
+   -40,
+   402
+  ],
+  "var": "_root.ammo_bullets",
+  "text": "2000",
+  "len": 52
+ },
+ {
+  "idx": 914,
+  "cid": 596,
+  "flags": "0x308d",
+  "fid": 8,
+  "h": 320,
+  "col": "ffffffff",
+  "ml": null,
+  "lay": {
+   "al": 0,
+   "l": 0,
+   "r": 0,
+   "ind": 0,
+   "lead": 40
+  },
+  "rect": [
+   -40,
+   620,
+   -40,
+   402
+  ],
+  "var": "_root.ammo_rpg",
+  "text": "100",
+  "len": 47
+ },
+ {
+  "idx": 916,
+  "cid": 597,
+  "flags": "0x308d",
+  "fid": 8,
+  "h": 320,
+  "col": "ffffffff",
+  "ml": null,
+  "lay": {
+   "al": 0,
+   "l": 0,
+   "r": 0,
+   "ind": 0,
+   "lead": 40
+  },
+  "rect": [
+   -40,
+   620,
+   -40,
+   402
+  ],
+  "var": "_root.ammo_grenades",
+  "text": "100",
+  "len": 52
+ },
+ {
+  "idx": 918,
+  "cid": 598,
+  "flags": "0x308d",
+  "fid": 8,
+  "h": 320,
+  "col": "ffffffff",
+  "ml": null,
+  "lay": {
+   "al": 0,
+   "l": 0,
+   "r": 0,
+   "ind": 0,
+   "lead": 40
+  },
+  "rect": [
+   -40,
+   620,
+   -40,
+   402
+  ],
+  "var": "_root.ammo_rockets",
+  "text": "100",
+  "len": 51
+ },
+ {
+  "idx": 925,
+  "cid": 600,
+  "flags": "0x308d",
+  "fid": 8,
+  "h": 320,
+  "col": "ffffffff",
+  "ml": null,
+  "lay": {
+   "al": 0,
+   "l": 0,
+   "r": 0,
+   "ind": 0,
+   "lead": 40
+  },
+  "rect": [
+   -40,
+   620,
+   -40,
+   402
+  ],
+  "var": "_root.ammo_prox_mines",
+  "text": "100",
+  "len": 54
+ },
+ {
+  "idx": 944,
+  "cid": 606,
+  "flags": "0x308d",
+  "fid": 89,
+  "h": 360,
+  "col": "ff0000ff",
+  "ml": null,
+  "lay": {
+   "al": 2,
+   "l": 0,
+   "r": 0,
+   "ind": 0,
+   "lead": 40
+  },
+  "rect": [
+   -40,
+   1588,
+   -40,
+   577
+  ],
+  "var": "pause_text",
+  "text": "unpause",
+  "len": 47
+ },
+ {
+  "idx": 960,
+  "cid": 615,
+  "flags": "0x308d",
+  "fid": 8,
+  "h": 320,
+  "col": "ffffffff",
+  "ml": null,
+  "lay": {
+   "al": 0,
+   "l": 0,
+   "r": 0,
+   "ind": 0,
+   "lead": 40
+  },
+  "rect": [
+   -40,
+   639,
+   -40,
+   402
+  ],
+  "var": "_root.level",
+  "text": "100",
+  "len": 44
+ },
+ {
+  "idx": 964,
+  "cid": 617,
+  "flags": "0x308d",
+  "fid": 8,
+  "h": 320,
+  "col": "ffffffff",
+  "ml": null,
+  "lay": {
+   "al": 0,
+   "l": 0,
+   "r": 0,
+   "ind": 0,
+   "lead": 40
+  },
+  "rect": [
+   -40,
+   620,
+   -40,
+   402
+  ],
+  "var": "_root.ammo_shells",
+  "text": "100",
+  "len": 50
+ },
+ {
+  "idx": 1245,
+  "cid": 669,
+  "flags": "0x308d",
+  "fid": 8,
+  "h": 320,
+  "col": "000000ff",
+  "ml": null,
+  "lay": {
+   "al": 0,
+   "l": 0,
+   "r": 0,
+   "ind": 0,
+   "lead": 40
+  },
+  "rect": [
+   -40,
+   1760,
+   -40,
+   402
+  ],
+  "var": "_root.player_name",
+  "text": "2000",
+  "len": 51
+ },
+ {
+  "idx": 1249,
+  "cid": 671,
+  "flags": "0x308d",
+  "fid": 8,
+  "h": 240,
+  "col": "000000ff",
+  "ml": null,
+  "lay": {
+   "al": 0,
+   "l": 0,
+   "r": 0,
+   "ind": 0,
+   "lead": 40
+  },
+  "rect": [
+   -40,
+   976,
+   -40,
+   315
+  ],
+  "var": "_root.score",
+  "text": "2000",
+  "len": 45
+ },
+ {
+  "idx": 1270,
+  "cid": 688,
+  "flags": "0x300d",
+  "fid": 8,
+  "h": 480,
+  "col": "333333ff",
+  "ml": null,
+  "lay": {
+   "al": 0,
+   "l": 0,
+   "r": 0,
+   "ind": 0,
+   "lead": 40
+  },
+  "rect": [
+   -40,
+   2699,
+   -40,
+   780
+  ],
+  "var": "_root.avg_fps",
+  "text": null,
+  "len": 43
+ },
+ {
+  "idx": 1272,
+  "cid": 689,
+  "flags": "0x300d",
+  "fid": 8,
+  "h": 480,
+  "col": "333333ff",
+  "ml": null,
+  "lay": {
+   "al": 0,
+   "l": 0,
+   "r": 0,
+   "ind": 0,
+   "lead": 40
+  },
+  "rect": [
+   -40,
+   2699,
+   -40,
+   780
+  ],
+  "var": "_root.max_fps",
+  "text": null,
+  "len": 43
+ },
+ {
+  "idx": 1274,
+  "cid": 690,
+  "flags": "0x300d",
+  "fid": 8,
+  "h": 480,
+  "col": "333333ff",
+  "ml": null,
+  "lay": {
+   "al": 0,
+   "l": 0,
+   "r": 0,
+   "ind": 0,
+   "lead": 40
+  },
+  "rect": [
+   -40,
+   2699,
+   -40,
+   780
+  ],
+  "var": "_root.min_fps",
+  "text": null,
+  "len": 43
+ }
+]

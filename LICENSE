@@ -1,0 +1,43 @@
+MIT License
+
+Copyright (c) 2026 gunmaster-onslaught-2-cn contributors
+
+---
+
+【适用范围说明 / Scope】
+
+本许可证仅适用于本仓库中作者自行撰写的源代码、翻译文本、二进制分析所得的数据
+（包括 scripts/ 下的 Python 脚本、data/ 下的 JSON 数据、docs 与 README 文字）。
+
+本许可证【不适用】于、也【不包含】以下任何内容：
+  1. 《孤胆枪手》/ GunMaster Onslaught 2.0 的游戏本体（SWF）、美术、音效、音乐及其中
+     的任何代码或素材 —— 其著作权归原作者 Jason Reinsvold（Lost Vectors）及音乐作者
+     Marcus Tyr 所有，本仓库不分发这些内容；
+  2. Ruffle 播放器（ruffle.js / *.wasm）—— 由 Ruffle LLC 及贡献者以 MIT 或 Apache-2.0
+     双许可发布，详见第三部分与 third_party/ruffle/ 下的许可原文；
+  3. 任何第三方商标、名称或标识。
+
+本仓库是粉丝自制的非官方汉化 / 修复脚本集合，与原作者及 Ruffle 项目均无关联，
+未获得原作者的官方授权或背书。若权利人认为本仓库内容不妥，请联系删除。
+
+---
+
+MIT License 正文（英文，具有法律效力）：
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.

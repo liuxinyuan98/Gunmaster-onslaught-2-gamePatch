@@ -1,0 +1,178 @@
+{
+ "9": {
+  "advUpper": 1200,
+  "len": 4
+ },
+ "18": {
+  "advUpper": 7200,
+  "len": 28
+ },
+ "91": {
+  "advUpper": 980,
+  "len": 2
+ },
+ "94": {
+  "advUpper": 310,
+  "len": 1
+ },
+ "96": {
+  "advUpper": 980,
+  "len": 2
+ },
+ "101": {
+  "advUpper": 490,
+  "len": 1
+ },
+ "107": {
+  "advUpper": 980,
+  "len": 2
+ },
+ "108": {
+  "advUpper": 980,
+  "len": 2
+ },
+ "110": {
+  "advUpper": 1650,
+  "len": 5
+ },
+ "113": {
+  "advUpper": 980,
+  "len": 2
+ },
+ "115": {
+  "advUpper": 3470,
+  "len": 13
+ },
+ "174": {
+  "advUpper": 1470,
+  "len": 3
+ },
+ "472": {
+  "advUpper": 980,
+  "len": 2
+ },
+ "473": {
+  "advUpper": 980,
+  "len": 2
+ },
+ "474": {
+  "advUpper": 2840,
+  "len": 4
+ },
+ "476": {
+  "advUpper": 1960,
+  "len": 4
+ },
+ "506": {
+  "advUpper": 500,
+  "len": 2
+ },
+ "508": {
+  "advUpper": 500,
+  "len": 2
+ },
+ "510": {
+  "advUpper": 500,
+  "len": 2
+ },
+ "512": {
+  "advUpper": 660,
+  "len": 2
+ },
+ "513": {
+  "advUpper": 1250,
+  "len": 5
+ },
+ "515": {
+  "advUpper": 500,
+  "len": 2
+ },
+ "517": {
+  "advUpper": 500,
+  "len": 2
+ },
+ "519": {
+  "advUpper": 500,
+  "len": 2
+ },
+ "520": {
+  "advUpper": 2870,
+  "len": 7
+ },
+ "535": {
+  "advUpper": 1830,
+  "len": 3
+ },
+ "574": {
+  "advUpper": 980,
+  "len": 2
+ },
+ "599": {
+  "advUpper": 210,
+  "len": 1
+ },
+ "601": {
+  "advUpper": 1470,
+  "len": 3
+ },
+ "603": {
+  "advUpper": 660,
+  "len": 2
+ },
+ "606": {
+  "advUpper": 740,
+  "len": 2
+ },
+ "612": {
+  "advUpper": 500,
+  "len": 2
+ },
+ "613": {
+  "advUpper": 500,
+  "len": 2
+ },
+ "614": {
+  "advUpper": 500,
+  "len": 2
+ },
+ "616": {
+  "advUpper": 500,
+  "len": 2
+ },
+ "670": {
+  "advUpper": 750,
+  "len": 3
+ },
+ "672": {
+  "advUpper": 750,
+  "len": 3
+ },
+ "683": {
+  "advUpper": 2160,
+  "len": 8
+ },
+ "684": {
+  "advUpper": 2160,
+  "len": 8
+ },
+ "685": {
+  "advUpper": 2970,
+  "len": 9
+ },
+ "520b": {
+  "advUpper": 820,
+  "len": 2
+ },
+ "520c": {
+  "advUpper": 4750,
+  "len": 19
+ },
+ "606b": {
+  "advUpper": 740,
+  "len": 2
+ },
+ "101b": {
+  "advUpper": 490,
+  "len": 1
+ }
+}
